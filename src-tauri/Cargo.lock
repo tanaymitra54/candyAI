@@ -2459,7 +2459,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "handy"
+name = "candyai"
 version = "0.10.0"
 dependencies = [
  "anyhow",

@@ -751,7 +751,7 @@
       "updateChecks": {
         "label": "Güncellemeleri Kontrol Et",
         "description": "candyAI için yeni sürümleri otomatik olarak kontrol eder",
-        "lockedDescription": "Sistem yapılandırması tarafından devre dışı bırakıldı (HANDY_DISABLE_UPDATER)"
+        "lockedDescription": "Sistem yapılandırması tarafından devre dışı bırakıldı (CANDY_DISABLE_UPDATER)"
       },
       "whatsNewPreview": {
         "title": "Yenilikleri Önizle",

@@ -1,12 +1,12 @@
 /**
  * candyAI wordmark.
  *
- * Replaces the upstream "Handy" outline path with live text, so the brand can
+ * Replaces the upstream "candyAI" outline path with live text, so the brand can
  * change without redrawing an SVG. Two tones: "candy" in the soft orange,
  * "AI" in the primary orange. `textLength` pins the layout to the viewBox so
  * the mark keeps its proportions at every size.
  */
-const HandyTextLogo = ({
+const CandyTextLogo = ({
   width,
   height,
   className,
@@ -43,4 +43,4 @@ const HandyTextLogo = ({
   );
 };
 
-export default HandyTextLogo;
+export default CandyTextLogo;

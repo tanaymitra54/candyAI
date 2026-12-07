@@ -751,7 +751,7 @@
       "updateChecks": {
         "label": "Перевірка оновлень",
         "description": "Автоматично перевіряти наявність нових версій candyAI",
-        "lockedDescription": "Вимкнено системною конфігурацією (HANDY_DISABLE_UPDATER)"
+        "lockedDescription": "Вимкнено системною конфігурацією (CANDY_DISABLE_UPDATER)"
       },
       "whatsNewPreview": {
         "title": "Попередній перегляд новин",

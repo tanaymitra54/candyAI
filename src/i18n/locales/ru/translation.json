@@ -751,7 +751,7 @@
       "updateChecks": {
         "label": "Проверять наличие обновлений",
         "description": "Автоматически проверять наличие новых версий candyAI",
-        "lockedDescription": "Отключено системной конфигурацией (HANDY_DISABLE_UPDATER)"
+        "lockedDescription": "Отключено системной конфигурацией (CANDY_DISABLE_UPDATER)"
       },
       "whatsNewPreview": {
         "title": "Предпросмотр новинок",

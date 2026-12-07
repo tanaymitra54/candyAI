@@ -751,7 +751,7 @@
       "updateChecks": {
         "label": "Verificar Atualizações",
         "description": "Verificar automaticamente novas versões do candyAI",
-        "lockedDescription": "Desativado pela configuração do sistema (HANDY_DISABLE_UPDATER)"
+        "lockedDescription": "Desativado pela configuração do sistema (CANDY_DISABLE_UPDATER)"
       },
       "whatsNewPreview": {
         "title": "Pré-visualizar novidades",
