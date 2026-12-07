@@ -106,12 +106,3 @@ Weights download on first use from Hugging Face and are cached in
 `~/Library/Application Support/com.candyai.io/models/`. They are not in this repository.
 
 Measured on an M1: 49 s of audio transcribed in 4.2 s, about 11.6× real time, Metal backend.
-
-## Licence and attribution
-
-MIT. candyAI is a redistribution of [Handy](https://github.com/cjpais/Handy) by CJ Pais.
-The upstream copyright notice is retained in [LICENSE](LICENSE), and every modification is
-listed in [NOTICE.md](NOTICE.md).
-
-The default model weights are licensed **CC-BY-4.0** by NVIDIA, separately from this
-application's code.
